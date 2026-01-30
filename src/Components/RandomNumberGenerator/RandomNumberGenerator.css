@@ -1,0 +1,107 @@
+.full-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column; /* to align content vertically */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Headings and Text */
+h1 {
+  color: rgb(28, 244, 36);
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+p {
+  color: rgb(226, 17, 17);
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Button Styles */
+button {
+  background-color: #2100c9;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1800a3;
+  transform: scale(1.05);
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  button {
+    width: 80%;
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .full-container {
+    background-size: cover;
+    padding: 15px;
+  }
+}
+
+/*  Tablet Devices */
+@media (min-width: 601px) and (max-width: 1024px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 22px;
+  }
+
+  button {
+    width: 50%;
+    font-size: 18px;
+    padding: 12px;
+  }
+
+  .full-container {
+    background-size: cover;
+  }
+}
+
+/*  Desktop Devices */
+@media (min-width: 1025px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  p {
+    font-size: 28px;
+  }
+
+  button {
+    width: auto;
+    font-size: 20px;
+    padding: 12px 25px;
+  }
+}
